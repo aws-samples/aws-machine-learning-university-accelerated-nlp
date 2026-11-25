@@ -3,11 +3,6 @@
 
 This repository contains __slides__, __notebooks__ and __datasets__ for the __Machine Learning University (MLU) Accelerated Natural Language Processing__ class. Our mission is to make Machine Learning accessible to everyone. We have courses available across many topics of machine learning and believe knowledge of ML can be a key enabler for success. This class is designed to help you get started with Natural Language Processing (NLP), learn widely used techniques and apply them on real-world problems.
 
-## YouTube
-Watch all NLP class video recordings in this [YouTube playlist](https://www.youtube.com/playlist?list=PL8P_Z6C4GcuWfAq8Pt6PBYlck4OprHXsw) from our [YouTube channel](https://www.youtube.com/channel/UC12LqyqTQYbXatYS9AA7Nuw/playlists).
-
-[![Playlist](https://img.youtube.com/vi/0FXKbEgz-uU/0.jpg)](https://www.youtube.com/playlist?list=PL8P_Z6C4GcuWfAq8Pt6PBYlck4OprHXsw)
-
 ## Course Overview
 There are three lectures and one final project in this class. Course overview is below.
 
@@ -15,27 +10,27 @@ Lecture 1
 | title | studio lab |
 | :---: | ---: |
 | Introduction to ML | - |
-| Intro to NLP and Text Processing | [![Open In Studio Lab](https://studiolab.sagemaker.aws/studiolab.svg)](https://studiolab.sagemaker.aws/import/github/aws-samples/aws-machine-learning-university-accelerated-nlp/blob/main/notebooks/MLA-NLP-Lecture1-Text-Process.ipynb)|
-| Bag of Words (BoW) | [![Open In Studio Lab](https://studiolab.sagemaker.aws/studiolab.svg)](https://studiolab.sagemaker.aws/import/github/aws-samples/aws-machine-learning-university-accelerated-nlp/blob/main/notebooks/MLA-NLP-Lecture1-BOW.ipynb) |
-| K Nearest Neighbors (KNN) | [![Open In Studio Lab](https://studiolab.sagemaker.aws/studiolab.svg)](https://studiolab.sagemaker.aws/import/github/aws-samples/aws-machine-learning-university-accelerated-nlp/blob/main/notebooks/MLA-NLP-Lecture1-KNN.ipynb) |
-| Final Project | [![Open In Studio Lab](https://studiolab.sagemaker.aws/studiolab.svg)](https://studiolab.sagemaker.aws/import/github/aws-samples/aws-machine-learning-university-accelerated-nlp/blob/main/notebooks/MLA-NLP-Lecture1-Final-Project.ipynb)
+| Intro to NLP and Text Processing |  |
+| Bag of Words (BoW) |  |
+| K Nearest Neighbors (KNN) |  |
+| Final Project |  |
 
 Lecture 2
 | title | studio lab |
 | :---: | ---: |
-| Tree-based Models | [![Open In Studio Lab](https://studiolab.sagemaker.aws/studiolab.svg)](https://studiolab.sagemaker.aws/import/github//aws-samples/aws-machine-learning-university-accelerated-nlp/blob/main/notebooks/MLA-NLP-Lecture2-Tree-Models.ipynb)|
-| Regression Models |Linear Regression [![Open In Studio Lab](https://studiolab.sagemaker.aws/studiolab.svg)](https://studiolab.sagemaker.aws/import/github/aws-samples/aws-machine-learning-university-accelerated-nlp/blob/main/notebooks/MLA-NLP-Lecture2-Linear-Regression.ipynb) <br> Logistic Regression [![Open In Studio Lab](https://studiolab.sagemaker.aws/studiolab.svg)](https://studiolab.sagemaker.aws/import/github/aws-samples/aws-machine-learning-university-accelerated-nlp/blob/main/notebooks/MLA-NLP-Lecture2-Logistic-Regression.ipynb) |
+| Tree-based Models |  |
+| Regression Models | Linear Regression <br> Logistic Regression |
 | Optimization-Regularization | - |
 | Hyperparameter Tuning | - |
-| Final Project | [![Open In Studio Lab](https://studiolab.sagemaker.aws/studiolab.svg)](https://studiolab.sagemaker.aws/import/github/aws-samples/aws-machine-learning-university-accelerated-nlp/blob/main/notebooks/MLA-NLP-Lecture2-Final-Project.ipynb)|
+| Final Project |  |
 
 Lecture 3
 | title | studio lab |
 | :---: | ---: |
-| Neural Networks | [![Open In Studio Lab](https://studiolab.sagemaker.aws/studiolab.svg)](https://studiolab.sagemaker.aws/import/github/aws-samples/aws-machine-learning-university-accelerated-nlp/blob/main/notebooks/MLA-NLP-Lecture3-Neural-Networks-PyTorch.ipynb) |
-| Word Embeddings | [![Open In Studio Lab](https://studiolab.sagemaker.aws/studiolab.svg)](https://studiolab.sagemaker.aws/import/github/aws-samples/aws-machine-learning-university-accelerated-nlp/blob/main/notebooks/MLA-NLP-Lecture3-Word-Vectors.ipynb)|
-| Recurrent Neural Networks (RNN) | [![Open In Studio Lab](https://studiolab.sagemaker.aws/studiolab.svg)](https://studiolab.sagemaker.aws/import/github//aws-samples/aws-machine-learning-university-accelerated-nlp/blob/main/notebooks/MLA-NLP-Lecture3-Recurrent-Neural-Networks-PyTorch.ipynb) |
-| Final Project | [![Open In Studio Lab](https://studiolab.sagemaker.aws/studiolab.svg)](https://studiolab.sagemaker.aws/import/github/aws-samples/aws-machine-learning-university-accelerated-nlp/blob/main/notebooks/MLA-NLP-Lecture3-Final-Project.ipynb)|
+| Neural Networks |  |
+| Word Embeddings |  |
+| Recurrent Neural Networks (RNN) |  |
+| Final Project |  |
 
 
 
