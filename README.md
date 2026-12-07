@@ -7,30 +7,30 @@ This repository contains __slides__, __notebooks__ and __datasets__ for the __Ma
 There are three lectures and one final project in this class. Course overview is below.
 
 Lecture 1
-| title | studio lab |
-| :---: | ---: |
-| Introduction to ML | - |
-| Intro to NLP and Text Processing |  |
-| Bag of Words (BoW) |  |
-| K Nearest Neighbors (KNN) |  |
-| Final Project |  |
+| title |
+| :---: |
+| Introduction to ML |
+| Intro to NLP and Text Processing |
+| Bag of Words (BoW) |
+| K Nearest Neighbors (KNN) |
+| Final Project |
 
 Lecture 2
-| title | studio lab |
-| :---: | ---: |
-| Tree-based Models |  |
-| Regression Models | Linear Regression <br> Logistic Regression |
-| Optimization-Regularization | - |
-| Hyperparameter Tuning | - |
-| Final Project |  |
+| title |
+| :---: |
+| Tree-based Models |
+| Regression Models |
+| Optimization-Regularization |
+| Hyperparameter Tuning |
+| Final Project |
 
 Lecture 3
-| title | studio lab |
-| :---: | ---: |
-| Neural Networks |  |
-| Word Embeddings |  |
-| Recurrent Neural Networks (RNN) |  |
-| Final Project |  |
+| title |
+| :---: |
+| Neural Networks |
+| Word Embeddings |
+| Recurrent Neural Networks (RNN) |
+| Final Project |
 
 
 
